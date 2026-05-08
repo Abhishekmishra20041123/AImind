@@ -1,1 +1,1 @@
-# AImind
+# AImind THE INTELLIGENT ONE
